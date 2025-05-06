@@ -61,4 +61,9 @@ kubectl describe pod <pod-name>
 ## STEP 7: Access WordPress
 kubectl port-forward svc/wordpress-service 8080:80
 
+## STEP 8: Should be able to see the below page 
+
+![image](https://github.com/user-attachments/assets/7b6922f8-ca4c-4d75-9330-1a21ea5a23f2)
+ 
+
 
