@@ -34,20 +34,20 @@ sudo mkdir -p /mnt/data/wordpress
 sudo chmod 777 /mnt/data/mysql /mnt/data/wordpress
 
 ## STEP 2: Create PersistentVolumes (PV)
-kubectl apply -f pv.yaml
+kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/mysql-deployment.yaml
 
 ## STEP 3: Create Secrets and ConfigMap
 
-kubectl apply -f wordpress-secret.yaml
-kubectl apply -f wordpress-configmap.yaml
+kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/wordpress-secret.yaml
+kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/wordpress-configmap.yaml
 
 ## STEP 4: MySQL Deployment + PVC
 
-kubectl apply -f mysql-deployment.yaml
+kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/mysql-deployment.yaml
 
 ## STEP 5: WordPress Deployment + PVC
 
-kubectl apply -f wordpress-deployment.yaml
+kubectl apply -f [wordpress-deployment.yaml](https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/wordpress-deployment.yaml)
 
 ## STEP 6: Check Status
 
