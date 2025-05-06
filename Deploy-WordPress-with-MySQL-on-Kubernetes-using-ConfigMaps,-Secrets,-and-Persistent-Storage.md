@@ -47,7 +47,7 @@ kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kuberne
 
 ## STEP 5: WordPress Deployment + PVC
 
-kubectl apply -f [wordpress-deployment.yaml](https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/wordpress-deployment.yaml)
+kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/wordpress-deployment.yaml
 
 ## STEP 6: Check Status
 
