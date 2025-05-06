@@ -35,32 +35,32 @@ SSH into the node (master or worker, depending on your pod scheduling) and run:
 * sudo chmod 777 /mnt/data/mysql /mnt/data/wordpress`
 
 ## STEP 2: Create PersistentVolumes (PV)
-kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/mysql-deployment.yaml
+* kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/mysql-deployment.yaml
 
 ## STEP 3: Create Secrets and ConfigMap
 
-kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/wordpress-secret.yaml
-kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/wordpress-configmap.yaml
+* kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/wordpress-secret.yaml
+* kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/wordpress-configmap.yaml
 
 ## STEP 4: MySQL Deployment + PVC
 
-kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/mysql-deployment.yaml
+* kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/mysql-deployment.yaml
 
 ## STEP 5: WordPress Deployment + PVC
 
-kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/wordpress-deployment.yaml
+* kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/wordpress-deployment.yaml
 
 ## STEP 6: Check Status
 
-kubectl get pv
-kubectl get pvc
-kubectl get pods
+* kubectl get pv
+* kubectl get pvc
+* kubectl get pods
 
 All PVCs should be Bound and Pods Running. If not, run:
-kubectl describe pod <pod-name>
+* kubectl describe pod <pod-name>
 
 ## STEP 7: Access WordPress
-kubectl port-forward svc/wordpress-service 8080:80
+* kubectl port-forward svc/wordpress-service 8080:80
 
 ## STEP 8: Should be able to see the below page 
 
