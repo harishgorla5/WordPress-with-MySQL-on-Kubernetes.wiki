@@ -13,11 +13,11 @@ Filesystem      Size  Used Avail Use% Mounted on
 
 ### 3. 📦 Suggested Minimum System Requirements
 
-Component          Minimum Requirment
-Disk (/dev/root)   20GB
-Memory [RAM]        4GB
-VCPU                2Core
-OS                  Ubuntu
+* Component          * Minimum Requirment
+* Disk (/dev/root)   * 20GB
+* Memory [RAM]       * 4GB
+* VCPU               * 2Core
+* OS                 * Ubuntu
 
 # Description
 Before 
@@ -29,9 +29,10 @@ Kubernetes Deployments and Services for WordPress and MySQL
 
 ## STEP 1: Prepare Storage Paths on Node [perform this on both nodes]
 SSH into the node (master or worker, depending on your pod scheduling) and run:
-sudo mkdir -p /mnt/data/mysql
-sudo mkdir -p /mnt/data/wordpress
-sudo chmod 777 /mnt/data/mysql /mnt/data/wordpress
+
+* sudo mkdir -p /mnt/data/mysql`
+* sudo mkdir -p /mnt/data/wordpress`
+* sudo chmod 777 /mnt/data/mysql /mnt/data/wordpress`
 
 ## STEP 2: Create PersistentVolumes (PV)
 kubectl apply -f https://github.com/harishgorla5/WordPress-with-MySQL-on-Kubernetes/blob/main/mysql-deployment.yaml
